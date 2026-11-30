@@ -3,10 +3,11 @@
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://pulse-ai-test-seo.vercel.app/#organization",
       "name": "PulseAI Labs",
       "url": "https://pulse-ai-test-seo.vercel.app/",
       "logo": "https://pulse-ai-test-seo.vercel.app/logo.png",
-      "description": "Autonomous AI Engineering and bespoke machine learning architectures.",
+      "description": "Autonomous AI Engineering and Enterprise Cloud MVPs in Nagercoil.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Court Road, WCC Junction",
@@ -18,8 +19,12 @@
     },
     {
       "@type": "WebSite",
+      "@id": "https://pulse-ai-test-seo.vercel.app/#website",
       "url": "https://pulse-ai-test-seo.vercel.app/",
-      "name": "PulseAI Labs"
+      "name": "PulseAI Labs",
+      "publisher": {
+        "@id": "https://pulse-ai-test-seo.vercel.app/#organization"
+      }
     }
   ]
 }
