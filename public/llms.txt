@@ -4,14 +4,13 @@
 
 ## Core Services
 - [Services](https://pulse-ai-test-seo.vercel.app/services): LLM System Engineering, Custom RAG pipelines, local model fine-tuning, and deterministic prompt engineering.
-- [Enterprise Cloud MVPs](https://pulse-ai-test-seo.vercel.app/services): Full-stack web and mobile solutions engineered for rapid deployment.
-- [Virtual CTO Consulting](https://pulse-ai-test-seo.vercel.app/services): Fractional tech leadership guiding cloud architecture.
+- [Enterprise Cloud MVPs](https://pulse-ai-test-seo.vercel.app/services): Full-stack web and mobile solutions engineered for rapid deployment, fault tolerance, and sub-second latencies.
+- [Virtual CTO Consulting](https://pulse-ai-test-seo.vercel.app/services): Fractional tech leadership guiding cloud architecture and developer team building.
 
-## Company Pages
-- [About Us](https://pulse-ai-test-seo.vercel.app/about): Learn more about our Nagercoil HQ and core engineering team.
-- [Case Studies](https://pulse-ai-test-seo.vercel.app/case-studies): Explore our successful AI MVPs and sub-150ms pipeline implementations.
-- [Pricing](https://pulse-ai-test-seo.vercel.app/pricing): Transparent engagement models and tier breakdowns.
-- [Blog](https://pulse-ai-test-seo.vercel.app/blog): Technical deep dives into AI engineering and cloud platforms.
-- [Careers](https://pulse-ai-test-seo.vercel.app/careers): Join our engineering team in South India.
-- [Contact](https://pulse-ai-test-seo.vercel.app/contact): Get in touch with our team.
-- [Privacy Policy](https://pulse-ai-test-seo.vercel.app/privacy-policy): Legal and data handling policies.
+## Company & Resources
+- [About Us](https://pulse-ai-test-seo.vercel.app/about): HQ and Core Lab located in Nagercoil, Kanyakumari District, Tamil Nadu.
+- [Case Studies](https://pulse-ai-test-seo.vercel.app/case-studies): Proven track record of 14+ AI MVPs shipped and 99.9% uptime SLAs.
+- [Pricing](https://pulse-ai-test-seo.vercel.app/pricing): Transparent engagement models.
+- [Blog](https://pulse-ai-test-seo.vercel.app/blog): Technical insights on AI agents and cloud systems.
+- [Careers](https://pulse-ai-test-seo.vercel.app/careers): Join our engineering team.
+- [Contact](https://pulse-ai-test-seo.vercel.app/contact): Get in touch with our engineering team.

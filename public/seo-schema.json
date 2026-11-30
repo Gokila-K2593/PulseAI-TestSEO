@@ -6,7 +6,7 @@
       "name": "PulseAI Labs",
       "url": "https://pulse-ai-test-seo.vercel.app/",
       "logo": "https://pulse-ai-test-seo.vercel.app/logo.png",
-      "description": "Autonomous AI Engineering and bespoke machine learning architectures.",
+      "description": "Engineering intelligent software, LLM systems, and custom digital infrastructure in South India.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Court Road, WCC Junction",
@@ -14,6 +14,11 @@
         "addressRegion": "Tamil Nadu",
         "postalCode": "629001",
         "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Support",
+        "url": "https://pulse-ai-test-seo.vercel.app/contact"
       }
     },
     {
