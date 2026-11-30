@@ -3,15 +3,15 @@
 > PulseAI Labs designs and delivers bespoke machine learning architectures, automated workflow orchestrators, and enterprise software solutions for startups and global enterprises.
 
 ## Core Services
-- [Services](https://pulse-ai-test-seo.vercel.app/services): LLM System Engineering, Custom RAG pipelines, local model fine-tuning, and deterministic prompt engineering.
-- [Enterprise Cloud MVPs](https://pulse-ai-test-seo.vercel.app/services): Full-stack web and mobile solutions engineered for rapid deployment.
-- [Virtual CTO Consulting](https://pulse-ai-test-seo.vercel.app/services): Fractional tech leadership guiding cloud architecture.
 
-## Company Pages
-- [About Us](https://pulse-ai-test-seo.vercel.app/about): Learn more about our Nagercoil HQ and core engineering team.
-- [Case Studies](https://pulse-ai-test-seo.vercel.app/case-studies): Explore our successful AI MVPs and sub-150ms pipeline implementations.
-- [Pricing](https://pulse-ai-test-seo.vercel.app/pricing): Transparent engagement models and tier breakdowns.
-- [Blog](https://pulse-ai-test-seo.vercel.app/blog): Technical deep dives into AI engineering and cloud platforms.
-- [Careers](https://pulse-ai-test-seo.vercel.app/careers): Join our engineering team in South India.
-- [Contact](https://pulse-ai-test-seo.vercel.app/contact): Get in touch with our team.
-- [Privacy Policy](https://pulse-ai-test-seo.vercel.app/privacy-policy): Legal and data handling policies.
+- [Services](https://pulse-ai-test-seo.vercel.app/services): Custom retrieval-augmented generation pipelines, local model fine-tuning, deterministic prompt engineering, and enterprise cloud MVPs.
+- [Pricing](https://pulse-ai-test-seo.vercel.app/pricing): Transparent pricing models for MVP development, consulting, and ongoing AI system engineering.
+- [Case Studies](https://pulse-ai-test-seo.vercel.app/case-studies): Proven track record of 14+ AI MVPs shipped with sub-150ms pipeline latency and 99.9% uptime SLA.
+
+## Company & Resources
+
+- [About Us](https://pulse-ai-test-seo.vercel.app/about): Engineering intelligent software, LLM systems, and custom digital infrastructure in South India.
+- [Blog](https://pulse-ai-test-seo.vercel.app/blog): Technical articles and insights on autonomous AI engineering.
+- [Careers](https://pulse-ai-test-seo.vercel.app/careers): Join our core lab in Nagercoil.
+- [Contact](https://pulse-ai-test-seo.vercel.app/contact): Get in touch with our engineering team at Court Road, WCC Junction, Nagercoil, Tamil Nadu, 629001.
+- [Privacy Policy](https://pulse-ai-test-seo.vercel.app/privacy-policy): Read our data protection and privacy guidelines.
