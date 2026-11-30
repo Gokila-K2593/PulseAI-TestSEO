@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pulse-ai-test-seo.vercel.app/</loc>
+    <lastmod>2026-03-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -16,11 +17,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pulse-ai-test-seo.vercel.app/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pulse-ai-test-seo.vercel.app/case-studies</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -28,17 +24,22 @@
   <url>
     <loc>https://pulse-ai-test-seo.vercel.app/pricing</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulse-ai-test-seo.vercel.app/blog</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pulse-ai-test-seo.vercel.app/careers</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pulse-ai-test-seo.vercel.app/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pulse-ai-test-seo.vercel.app/privacy-policy</loc>
