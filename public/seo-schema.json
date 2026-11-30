@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "PulseAI Labs",
+      "url": "https://pulse-ai-test-seo.vercel.app/",
+      "logo": "https://pulse-ai-test-seo.vercel.app/logo.png",
+      "description": "Autonomous AI Engineering and bespoke machine learning architectures.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Court Road, WCC Junction",
+        "addressLocality": "Nagercoil",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "629001",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://pulse-ai-test-seo.vercel.app/",
+      "name": "PulseAI Labs"
+    }
+  ]
+}

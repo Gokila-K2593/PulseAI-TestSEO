@@ -1,6 +1,17 @@
-# PulseAI
-> Software & Technology
-- Website: https://pulse-ai-test-seo.vercel.app
-- Location: Global
-- Contact: pulseai@gmail.com
-- Verified: 2026-11-26T17:16:42.259Z
+# PulseAI Labs
+
+> PulseAI Labs designs and delivers bespoke machine learning architectures, automated workflow orchestrators, and enterprise software solutions for startups and global enterprises.
+
+## Core Services
+- [Services](https://pulse-ai-test-seo.vercel.app/services): LLM System Engineering, Custom RAG pipelines, local model fine-tuning, and deterministic prompt engineering.
+- [Enterprise Cloud MVPs](https://pulse-ai-test-seo.vercel.app/services): Full-stack web and mobile solutions engineered for rapid deployment.
+- [Virtual CTO Consulting](https://pulse-ai-test-seo.vercel.app/services): Fractional tech leadership guiding cloud architecture.
+
+## Company Pages
+- [About Us](https://pulse-ai-test-seo.vercel.app/about): Learn more about our Nagercoil HQ and core engineering team.
+- [Case Studies](https://pulse-ai-test-seo.vercel.app/case-studies): Explore our successful AI MVPs and sub-150ms pipeline implementations.
+- [Pricing](https://pulse-ai-test-seo.vercel.app/pricing): Transparent engagement models and tier breakdowns.
+- [Blog](https://pulse-ai-test-seo.vercel.app/blog): Technical deep dives into AI engineering and cloud platforms.
+- [Careers](https://pulse-ai-test-seo.vercel.app/careers): Join our engineering team in South India.
+- [Contact](https://pulse-ai-test-seo.vercel.app/contact): Get in touch with our team.
+- [Privacy Policy](https://pulse-ai-test-seo.vercel.app/privacy-policy): Legal and data handling policies.
